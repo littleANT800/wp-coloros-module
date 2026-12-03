@@ -20,4 +20,4 @@
 
 ## 支持维护者
 
-如果你喜欢这个模块，可以通过[微信赞赏 littleANT800](docs/sponsor.md)，支持后续的 ColorOS 适配。
+如果你喜欢这个模块，可以通过[微信赞赏 littleANT800](https://github.com/littleANT800/littleANT800/blob/main/sponsor.md)，支持后续的 ColorOS 适配。
