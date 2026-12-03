@@ -17,3 +17,7 @@
 在支持 Xposed 的设备上安装 APK，在 LSPosed 中启用模块并勾选系统桌面（`com.android.launcher`）及系统界面（`com.android.systemui`）。重新启动所选进程或重启手机后生效。其他系统版本的适配状态请以实际测试为准。
 
 导航图标的来源和许可见 [NOTICE](app/src/main/assets/NOTICE)。
+
+## 支持维护者
+
+如果你喜欢这个模块，可以通过[微信赞赏 littleANT800](docs/sponsor.md)，支持后续的 ColorOS 适配。
