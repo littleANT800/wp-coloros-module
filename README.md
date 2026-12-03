@@ -28,10 +28,10 @@
 
 | 从普通应用下拉操作中心 | 从无密码锁屏上推到桌面 |
 | --- | --- |
-| <img src="docs/preview/action-center.gif" width="240" alt="从系统设置顶部下拉，先露出快捷开关，继续下拉显示两条测试通知，再向上收起"> | <img src="docs/preview/swipe-to-unlock.gif" width="240" alt="锁屏随手指上移，停在半途时底下的磁贴已经可见，继续上推后进入桌面"> |
+| <img src="docs/preview/action-center.gif" width="240" alt="从系统设置顶部下拉，先露出快捷开关，继续下拉显示两条测试通知，再向上收起"> | <img src="docs/preview/swipe-to-unlock.gif" width="240" alt="猫咪锁屏壁纸随手指上移，停在半途时露出相册磁贴，继续上推后回到磁贴首页"> |
 | 浅拉先看快捷开关，再向下拖动手柄就能看到通知。上推收起后仍停在原来的应用。 | 锁屏跟着手指向上移动，下面的磁贴保持原位。录屏中途停了一下，可以看清两层的交界。 |
 
-正式版会阻止系统录下通知面板。操作中心这段取自同机适配测试，两条通知均为测试数据。解锁录屏中的私人壁纸和相册磁贴已遮挡。
+正式版会阻止系统录下通知面板。操作中心这段取自同机适配测试，两条通知均为测试数据。
 
 ### 打开应用与返回桌面
 
@@ -52,4 +52,6 @@
 
 ## 支持维护者
 
-如果你喜欢这个模块，可以通过[微信赞赏 littleANT800](https://github.com/littleANT800/littleANT800/blob/main/sponsor.md)，支持后续的 ColorOS 适配。
+如果你喜欢这个模块，可以用微信扫描下方赞赏码，支持后续的 ColorOS 适配。用手机浏览时，可以保存图片，再从微信「扫一扫」的相册中选择。
+
+<img src="https://raw.githubusercontent.com/littleANT800/littleANT800/main/assets/wechat-reward.png" width="320" alt="littleANT800 的微信赞赏码">
