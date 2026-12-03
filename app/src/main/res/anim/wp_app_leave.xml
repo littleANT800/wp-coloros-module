@@ -1,0 +1,20 @@
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shareInterpolator="false" android:zAdjustment="top">
+    <set android:shareInterpolator="true" android:duration="260"
+        android:interpolator="@interpolator/wp_page_turn">
+        <scale android:fromXScale="1" android:toXScale="0.12"
+            android:fromYScale="1" android:toYScale="1.075"
+            android:pivotX="0%" android:pivotY="50%" />
+        <!-- Composed into one window matrix. Magnifying X around the rotation gives
+             text baselines a visible slope while the left edge stays nearly vertical. -->
+        <scale android:fromXScale="8" android:toXScale="8"
+            android:fromYScale="1" android:toYScale="1" android:pivotX="0%" />
+        <rotate android:fromDegrees="0" android:toDegrees="1.15"
+            android:pivotX="0%" android:pivotY="50%" />
+        <scale android:fromXScale="0.125" android:toXScale="0.125"
+            android:fromYScale="1" android:toYScale="1" android:pivotX="0%" />
+    </set>
+    <alpha android:fromAlpha="1" android:toAlpha="0" android:startOffset="145"
+        android:duration="115"
+        android:interpolator="@android:anim/accelerate_interpolator" />
+</set>

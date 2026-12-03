@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="WP 导航与侧翻" android:allowBackup="false">
+        <meta-data android:name="xposedmodule" android:value="true"/>
+        <meta-data android:name="xposeddescription" android:value="WP 通知横幅、操作中心、状态栏、全局三键和应用侧翻。适用于 ColorOS 系统桌面 17.3.12、SystemUI 17.99.02。"/>
+        <meta-data android:name="xposedminversion" android:value="82"/>
+        <meta-data android:name="xposedscope" android:resource="@array/scope"/>
+    </application>
+</manifest>
